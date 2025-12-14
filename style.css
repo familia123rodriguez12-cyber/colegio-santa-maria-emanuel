@@ -1,0 +1,273 @@
+/* PALETA DE COLORES
+   Azul Nocturno Suave: #1a237e
+   Azul Cielo Claro (Base de Nieve): #e3f2fd
+   Dorado Suave (Acento): #FFD700
+   Azul oscuro para texto: #0d47a1
+*/
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    /* Fondo con gradiente de cielo nevado */
+    background: linear-gradient(180deg, #e3f2fd 0%, #b3e5fc 50%, #81d4fa 100%);
+    color: #0d47a1; /* Texto azul oscuro general */
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* EFECTO DE NUBES/ESTRELLAS (Simula el fondo de la imagen) */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Patrón de estrellas y círculos (similares a la imagen de referencia) */
+    background-image: radial-gradient(#fff 15%, transparent 16%), 
+                      radial-gradient(#ffd700 10%, transparent 11%);
+    background-size: 80px 80px, 40px 40px;
+    background-position: 0 0, 40px 40px;
+    opacity: 0.2; 
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ENCABEZADO NEVADO */
+.snowy-header {
+    display: flex;
+    align-items: center;
+    background-color: #1a237e; 
+    color: white;
+    padding: 30px 40px;
+    border-bottom: 4px solid #FFD700;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.elegant-logo {
+    width: 75px;
+    height: auto;
+    margin-right: 25px;
+}
+
+.header-content h1 {
+    margin: 0;
+    font-size: 2.5em;
+    font-weight: 500;
+}
+
+.header-content p {
+    margin: 5px 0 0 0;
+    font-style: italic;
+    color: #FFD700;
+}
+
+/* NAVEGACIÓN ELEGANTE */
+.elegant-nav {
+    background-color: #3f51b5;
+    padding: 10px 0;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.elegant-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.elegant-nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s; /* Añadimos transform */
+}
+
+.elegant-nav ul li a:hover {
+    background-color: #FFD700;
+    color: #1a237e;
+    transform: translateY(-2px); /* Efecto de elevación al pasar el ratón */
+}
+
+/* ------------------- ESTRUCTURA DE COLUMNAS ------------------- */
+.main-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 10px;
+}
+
+.two-column-layout {
+    display: flex;
+    gap: 30px; 
+    flex-wrap: wrap; 
+}
+
+.column {
+    flex: 1; 
+    min-width: 300px; 
+}
+
+/* SECCIONES (Diseño "Snow Card" - Tarjeta Nevado/Flotante) */
+.snow-card {
+    padding: 20px; 
+    margin-bottom: 30px; 
+    background-color: rgba(255, 255, 255, 0.95); 
+    border-radius: 10px; 
+    border: 1px solid #c5cae9; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s;
+}
+
+.snow-card h2 {
+    color: #0d47a1; 
+    border-bottom: 2px solid #FFD700;
+    padding-bottom: 8px;
+    margin-top: 0;
+    font-size: 1.4em;
+}
+
+/* ESTILO DE LISTAS ELEGANTES (Para la sección Navidad) */
+.elegant-list {
+    list-style: none;
+    padding: 0;
+}
+
+.elegant-list li {
+    padding-left: 25px;
+    position: relative;
+    margin-bottom: 8px;
+    color: #0d47a1;
+}
+
+.elegant-list li::before {
+    content: "❄"; /* Icono de copo de nieve */
+    color: #3f51b5;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    font-size: 1.2em;
+}
+
+/* ESTILO DE LA SECCIÓN DE VALORES (3. Valores que Promovemos) */
+.values-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.value-item {
+    background-color: #bbdefb; 
+    color: #1a237e; 
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.9em;
+    border: 1px solid #90caf9;
+}
+
+/* ESTILO DE ENLACES SOCIALES (Redes) */
+.social-links-list {
+    list-style: none;
+    padding: 0;
+    text-align: center; /* Nuevo: Centra los elementos de la lista */
+}
+
+.social-links-list li {
+    display: inline-block; /* Nuevo: Pone los botones uno al lado del otro */
+    margin: 0 5px 10px 5px;
+}
+
+.social-links-list li a {
+    text-decoration: none;
+    color: white; 
+    font-weight: bold;
+    background-color: #3f51b5;
+    /* Cambiado de display: block a inline-block para que el ancho se ajuste */
+    display: inline-block; 
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.social-links-list li a:hover {
+    background-color: #FFD700;
+    color: #1a237e;
+}
+
+/* --- ESTILOS PARA LA GALERÍA CON LEYENDAS --- */
+.photo-gallery h2 {
+    text-align: center;
+}
+
+.gallery-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery-item {
+    width: 48%; /* Mismo ancho que antes, pero ahora es un contenedor para img + texto */
+    position: relative;
+    text-align: center; 
+}
+
+.gallery-img {
+    width: 100%; 
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+    object-fit: cover; 
+    margin-bottom: 5px; /* Espacio antes de la leyenda */
+}
+
+.gallery-img:hover {
+    transform: scale(1.03); 
+}
+
+.photo-caption {
+    font-size: 0.9em;
+    color: #3f51b5;
+    font-style: italic;
+    margin: 0;
+}
+
+
+/* PIE DE PÁGINA NEVADO */
+.snowy-footer {
+    background-color: #1a237e;
+    color: #bbdefb;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .two-column-layout {
+        flex-direction: column;
+    }
+    
+    .snowy-header {
+        flex-direction: column; 
+        text-align: center;
+        padding: 20px;
+    }
+
+    .elegant-nav ul {
+        flex-wrap: wrap;
+    }
+    
+    .gallery-item {
+        width: 100%; /* Una imagen por fila en móvil */
+    }
+}
